@@ -1,0 +1,15 @@
+T640
+scp -P 2345 -r "E:\Exosphere_Project\dataset" xuke@10.157.68.40:/home/xuke/Tianzhen/Exosphere-main/
+T630
+scp -r -P 41565 "E:\TFC-main 2\TFC-Main" xuke@10.157.68.40:/home/xuke/tian_zhen_Exophere
+
+mamba-ssm:
+pip install --upgrade pip setuptools wheel cmake ninja
+
+pip uninstall -y mamba-ssm
+
+cd mamba
+
+pip install . --use-pep517 --no-build-isolation
+
+python -c "import mamba_ssm; print('mamba-ssm installed successfully')"
